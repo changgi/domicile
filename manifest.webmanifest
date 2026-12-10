@@ -1,0 +1,22 @@
+{
+  "name": "Domicile — 주민등록 신고·직권조치 대장",
+  "short_name": "Domicile",
+  "description": "주민등록 대장의 14일 신고·사후확인 15일·사실조사·최고공고 7일·직권조치·통지 14일·이의 30일·보존을 여덟 신호로 점검하는 정적 도구.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f1efe7",
+  "theme_color": "#2c4636",
+  "lang": "ko",
+  "icons": [
+    {
+      "src": "assets/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "assets/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

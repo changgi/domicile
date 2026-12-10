@@ -1,0 +1,14 @@
+{
+  "name": "domicile",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Domicile — 주민등록 신고·직권조치 대장의 14일 신고·사후확인 15일·사실조사·최고공고 7일·직권조치·통지 14일·이의 30일·보존을 여덟 신호로 점검하는 정적 도구 (KO/EN, 전송 0)",
+  "license": "MIT",
+  "scripts": {
+    "test": "node --test tests/",
+    "e2e": "python3 scripts/e2e_check.py",
+    "live": "python3 scripts/live_check.py"
+  },
+  "devDependencies": {}
+}
