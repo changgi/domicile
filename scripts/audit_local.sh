@@ -18,4 +18,4 @@ for _ in $(seq 1 40); do
 done
 
 python3 /workspace/scripts/design_17_audit.py "http://127.0.0.1:$PORT/index.html" \
-  --out-dir "$OUT" --shots --label "127.0.0.1:${PORT}=inspectline-local" "$@"
+  --out-dir "$OUT" --shots --label "127.0.0.1:${PORT}=domicile-local" "$@"
